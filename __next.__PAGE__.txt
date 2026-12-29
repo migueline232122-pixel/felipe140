@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+a:"/_next/static/chunks/0_9a5ojnaty8i.js"
+b:"/_next/static/chunks/1y1xqbrrw5etb.js"
+c:I[55431,["$2","$a","$b"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/1t2vv9680yaln.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lc",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/0_9a5ojnaty8i.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1y1xqbrrw5etb.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1t2vv9680yaln.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"es-CO","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(sessionStorage.getItem(\"140\")||matchMedia(\"(prefers-reduced-motion: reduce)\").matches)document.documentElement.classList.add(\"sin-entrada\")}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"perdido","children":[["$","h1",null,{"children":"Fuera de pista."}],["$","p",null,{"children":"Esta página no existe."}],["$","$L6",null,{"className":"boton","href":"/","children":["$","span",null,{"children":"Volver a la pista"}]}]]}],[]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Felipe Núñez\",\"jobTitle\":\"Piloto de motovelocidad\",\"nationality\":\"Colombia\",\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Pitalito, Huila, Colombia\"},\"sameAs\":[\"https://www.instagram.com/felipenunez140/\",\"https://www.tiktok.com/@felipenunez140\",\"https://www.youtube.com/@felipenunez140\"]}"}}]]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#080808"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Felipe Núñez #140, piloto colombiano de motovelocidad"}],["$","meta","1",{"name":"description","content":"Sitio oficial de Felipe Núñez, dorsal 140. De Pitalito, Huila, a las pistas de Colombia: su historia, su moto, los circuitos y cómo apoyarlo."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://felipe140.xn--bulul-cva.tech/"}],["$","meta","4",{"property":"og:title","content":"Felipe Núñez #140, piloto colombiano de motovelocidad"}],["$","meta","5",{"property":"og:description","content":"Sitio oficial de Felipe Núñez, dorsal 140. De Pitalito, Huila, a las pistas de Colombia: su historia, su moto, los circuitos y cómo apoyarlo."}],["$","meta","6",{"property":"og:url","content":"https://felipe140.xn--bulul-cva.tech/"}],["$","meta","7",{"property":"og:locale","content":"es_CO"}],["$","meta","8",{"property":"og:image","content":"https://felipe140.xn--bulul-cva.tech/og.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Casco de Felipe Núñez con el dorsal 140"}],["$","meta","12",{"property":"og:type","content":"profile"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Felipe Núñez #140, piloto colombiano de motovelocidad"}],["$","meta","15",{"name":"twitter:description","content":"Sitio oficial de Felipe Núñez, dorsal 140. De Pitalito, Huila, a las pistas de Colombia: su historia, su moto, los circuitos y cómo apoyarlo."}],["$","meta","16",{"name":"twitter:image","content":"https://felipe140.xn--bulul-cva.tech/og.jpg"}],["$","link","17",{"rel":"icon","href":"/icono.svg"}],["$","$L15","18",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"xxOHrRc2bjQhgTA2qeWR5"}
+f:null
+8:300
+17:true
+8:C
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
